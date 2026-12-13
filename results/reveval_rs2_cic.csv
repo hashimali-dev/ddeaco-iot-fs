@@ -1,0 +1,61 @@
+split,seed,algo,k,f1,nodes
+1,1,Random search (low density),17,0.7053052029804938,1295
+1,1,Random search (size-matched),18,0.7219148945048028,1041
+1,2,Random search (low density),11,0.6986255657601506,1837
+1,2,Random search (size-matched),19,0.7223683044194426,1079
+1,3,Random search (low density),18,0.7269948047150163,1221
+1,3,Random search (size-matched),20,0.7227350795969774,1219
+2,1,Random search (low density),13,0.6773393402878477,1405
+2,1,Random search (size-matched),20,0.7158296391101785,1191
+2,2,Random search (low density),12,0.6952482260997753,1273
+2,2,Random search (size-matched),16,0.7143997508136556,1499
+2,3,Random search (low density),12,0.6925070053483444,1447
+2,3,Random search (size-matched),16,0.7019305668758302,1541
+3,1,Random search (low density),17,0.7069318267983999,1341
+3,1,Random search (size-matched),15,0.7203208854617897,1117
+3,2,Random search (low density),12,0.6972518736673097,1213
+3,2,Random search (size-matched),15,0.7187971923801646,1087
+3,3,Random search (low density),18,0.7305999695625619,1363
+3,3,Random search (size-matched),15,0.7045652296841575,1791
+4,1,Random search (low density),16,0.7147967470264395,1589
+4,1,Random search (size-matched),20,0.7261912802168438,1255
+4,2,Random search (low density),12,0.6917688938994854,1387
+4,2,Random search (size-matched),17,0.7237670609917222,941
+4,3,Random search (low density),18,0.7256126588027276,1353
+4,3,Random search (size-matched),16,0.7098830254580701,1275
+5,1,Random search (low density),15,0.6814137323905828,1051
+5,1,Random search (size-matched),17,0.7126945846318076,959
+5,2,Random search (low density),14,0.6983806122183397,1193
+5,2,Random search (size-matched),23,0.715577690947205,1211
+5,3,Random search (low density),18,0.7278478923548881,1289
+5,3,Random search (size-matched),15,0.7228776557581831,1089
+6,1,Random search (low density),15,0.6855130359572217,1099
+6,1,Random search (size-matched),18,0.7177961125585272,985
+6,2,Random search (low density),14,0.7033317939063025,1167
+6,2,Random search (size-matched),15,0.707238291837744,1221
+6,3,Random search (low density),14,0.7129364297658161,1257
+6,3,Random search (size-matched),17,0.7175964188093422,1125
+7,1,Random search (low density),17,0.7064373892531044,1279
+7,1,Random search (size-matched),16,0.7039745874557842,911
+7,2,Random search (low density),11,0.7016687638701211,1885
+7,2,Random search (size-matched),14,0.7016498603804318,927
+7,3,Random search (low density),18,0.7247180221188421,1233
+7,3,Random search (size-matched),15,0.7031796688795493,905
+8,1,Random search (low density),16,0.7089539743114149,1557
+8,1,Random search (size-matched),15,0.706074950819414,1337
+8,2,Random search (low density),11,0.6988527969061082,1963
+8,2,Random search (size-matched),19,0.7082830020444292,927
+8,3,Random search (low density),18,0.724037047618876,1403
+8,3,Random search (size-matched),17,0.7246477705346301,1331
+9,1,Random search (low density),16,0.7149914366116639,1531
+9,1,Random search (size-matched),18,0.7121041706423032,909
+9,2,Random search (low density),12,0.6929471441739448,1243
+9,2,Random search (size-matched),18,0.7085246540522374,1091
+9,3,Random search (low density),18,0.7247764391851772,1423
+9,3,Random search (size-matched),19,0.7193215458428963,1097
+10,1,Random search (low density),16,0.7168552889381534,1545
+10,1,Random search (size-matched),15,0.7146088188819281,1037
+10,2,Random search (low density),12,0.6964714309364639,1191
+10,2,Random search (size-matched),18,0.7095540209760043,945
+10,3,Random search (low density),18,0.7258058742190856,1197
+10,3,Random search (size-matched),20,0.7242809803173536,1057

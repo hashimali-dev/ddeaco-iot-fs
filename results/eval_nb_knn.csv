@@ -1,0 +1,109 @@
+dev,seed,algo,k,f1
+Danmini_Doorbell,1,DDE-ACO,38,0.7904279103194202
+Danmini_Doorbell,1,GA,34,0.8348276270666936
+Danmini_Doorbell,1,Random search,22,0.7731377775335592
+Danmini_Doorbell,1,MI (matched k),38,0.8250151558983031
+Danmini_Doorbell,1,MI (own k),14,0.8465730345005725
+Danmini_Doorbell,1,DT-importance (matched k),38,0.8329663430790781
+Danmini_Doorbell,1,DT-importance (own k),4,0.8279707666732045
+Danmini_Doorbell,1,mRMR (matched k),38,0.8562441777344549
+Danmini_Doorbell,1,mRMR (own k),2,0.7863508897006688
+Danmini_Doorbell,1,RFE (matched k),38,0.8424250323913346
+Danmini_Doorbell,1,RFE (own k),10,0.843417891519591
+Danmini_Doorbell,1,All features,115,0.8520262630802038
+Ecobee_Thermostat,1,DDE-ACO,40,0.9240129329582946
+Ecobee_Thermostat,1,GA,37,0.8916712312645678
+Ecobee_Thermostat,1,Random search,23,0.8318476863045461
+Ecobee_Thermostat,1,MI (matched k),40,0.8323295068036852
+Ecobee_Thermostat,1,MI (own k),6,0.9101601965905946
+Ecobee_Thermostat,1,DT-importance (matched k),40,0.8269571653003691
+Ecobee_Thermostat,1,DT-importance (own k),14,0.9299199812587225
+Ecobee_Thermostat,1,mRMR (matched k),40,0.9144576845012552
+Ecobee_Thermostat,1,mRMR (own k),18,0.8509929643493986
+Ecobee_Thermostat,1,RFE (matched k),40,0.9007422723869305
+Ecobee_Thermostat,1,RFE (own k),8,0.908724798223074
+Ecobee_Thermostat,1,All features,115,0.9236091536784893
+Ennio_Doorbell,1,DDE-ACO,36,0.9487271125314976
+Ennio_Doorbell,1,GA,36,0.9985177248361765
+Ennio_Doorbell,1,Random search,23,0.9982028350405869
+Ennio_Doorbell,1,MI (matched k),36,0.9968723434644948
+Ennio_Doorbell,1,MI (own k),10,0.9970428397189138
+Ennio_Doorbell,1,DT-importance (matched k),36,0.968890001346168
+Ennio_Doorbell,1,DT-importance (own k),14,0.9983988215964381
+Ennio_Doorbell,1,mRMR (matched k),36,0.9419207013327959
+Ennio_Doorbell,1,mRMR (own k),20,0.9968734363962863
+Ennio_Doorbell,1,RFE (matched k),36,0.8777549840609369
+Ennio_Doorbell,1,RFE (own k),11,0.8785814538327148
+Ennio_Doorbell,1,All features,115,0.9976570992110403
+Philips_B120N10_Baby_Monitor,1,DDE-ACO,42,0.9978000786829296
+Philips_B120N10_Baby_Monitor,1,GA,35,0.996666179982813
+Philips_B120N10_Baby_Monitor,1,Random search,23,0.996032723707543
+Philips_B120N10_Baby_Monitor,1,MI (matched k),42,0.9942047535708824
+Philips_B120N10_Baby_Monitor,1,MI (own k),8,0.9923408760358815
+Philips_B120N10_Baby_Monitor,1,DT-importance (matched k),42,0.9942253336902963
+Philips_B120N10_Baby_Monitor,1,DT-importance (own k),4,0.9859328194930159
+Philips_B120N10_Baby_Monitor,1,mRMR (matched k),42,0.9949873255546726
+Philips_B120N10_Baby_Monitor,1,mRMR (own k),14,0.9841164625493339
+Philips_B120N10_Baby_Monitor,1,RFE (matched k),42,0.9948958288103493
+Philips_B120N10_Baby_Monitor,1,RFE (own k),8,0.9850581980705491
+Philips_B120N10_Baby_Monitor,1,All features,115,0.9939538732535094
+Provision_PT_737E_Security_Camera,1,DDE-ACO,40,0.9575506795817563
+Provision_PT_737E_Security_Camera,1,GA,36,0.8925561104185832
+Provision_PT_737E_Security_Camera,1,Random search,23,0.9572504392829417
+Provision_PT_737E_Security_Camera,1,MI (matched k),40,0.9563156871702055
+Provision_PT_737E_Security_Camera,1,MI (own k),13,0.8978055482994158
+Provision_PT_737E_Security_Camera,1,DT-importance (matched k),40,0.9860419417465467
+Provision_PT_737E_Security_Camera,1,DT-importance (own k),15,0.9582633993695231
+Provision_PT_737E_Security_Camera,1,mRMR (matched k),40,0.889190441937967
+Provision_PT_737E_Security_Camera,1,mRMR (own k),7,0.8739063781733151
+Provision_PT_737E_Security_Camera,1,RFE (matched k),40,0.8886540913262438
+Provision_PT_737E_Security_Camera,1,RFE (own k),14,0.9579759649403101
+Provision_PT_737E_Security_Camera,1,All features,115,0.9320843587899507
+Provision_PT_838_Security_Camera,1,DDE-ACO,38,0.9984638154679101
+Provision_PT_838_Security_Camera,1,GA,25,0.9990340680072075
+Provision_PT_838_Security_Camera,1,Random search,34,0.9955747795649188
+Provision_PT_838_Security_Camera,1,MI (matched k),38,0.9923269366035209
+Provision_PT_838_Security_Camera,1,MI (own k),7,0.9960936660940796
+Provision_PT_838_Security_Camera,1,DT-importance (matched k),38,0.9767085101284495
+Provision_PT_838_Security_Camera,1,DT-importance (own k),11,0.9979114617653697
+Provision_PT_838_Security_Camera,1,mRMR (matched k),38,0.9912867818979869
+Provision_PT_838_Security_Camera,1,mRMR (own k),16,0.9964682813849719
+Provision_PT_838_Security_Camera,1,RFE (matched k),38,0.998155786366543
+Provision_PT_838_Security_Camera,1,RFE (own k),14,0.9983191427521589
+Provision_PT_838_Security_Camera,1,All features,115,0.9844291940630685
+Samsung_SNH_1011_N_Webcam,1,DDE-ACO,38,0.8968449883233536
+Samsung_SNH_1011_N_Webcam,1,GA,26,0.9972103044170975
+Samsung_SNH_1011_N_Webcam,1,Random search,23,0.9974813943090168
+Samsung_SNH_1011_N_Webcam,1,MI (matched k),38,0.8968421831040514
+Samsung_SNH_1011_N_Webcam,1,MI (own k),13,0.9296184533423023
+Samsung_SNH_1011_N_Webcam,1,DT-importance (matched k),38,0.9300621581916774
+Samsung_SNH_1011_N_Webcam,1,DT-importance (own k),10,0.922640572681245
+Samsung_SNH_1011_N_Webcam,1,mRMR (matched k),38,0.9304823376569615
+Samsung_SNH_1011_N_Webcam,1,mRMR (own k),3,0.892590103284828
+Samsung_SNH_1011_N_Webcam,1,RFE (matched k),38,0.7968806789584961
+Samsung_SNH_1011_N_Webcam,1,RFE (own k),10,0.9903316552469891
+Samsung_SNH_1011_N_Webcam,1,All features,115,0.929823641624379
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,DDE-ACO,41,0.9813733974376481
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,GA,39,0.9873528506015171
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,Random search,22,0.9720026843663878
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,MI (matched k),41,0.9920939798007685
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,MI (own k),5,0.9988619515095372
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,DT-importance (matched k),41,0.9833092459714755
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,DT-importance (own k),15,0.9967372323000875
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,mRMR (matched k),41,0.9771640683681425
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,mRMR (own k),26,0.9936521341955081
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,RFE (matched k),41,0.9926121010594124
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,RFE (own k),10,0.9966322863506883
+SimpleHome_XCS7_1002_WHT_Security_Camera,1,All features,115,0.9749614820358272
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,DDE-ACO,41,0.9940093933437135
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,GA,21,0.9929728318864094
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,Random search,23,0.9933543284443389
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,MI (matched k),41,0.9902261812447709
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,MI (own k),11,0.9915759874259079
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,DT-importance (matched k),41,0.9879951681877963
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,DT-importance (own k),14,0.9930242302776053
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,mRMR (matched k),41,0.9878110772651407
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,mRMR (own k),7,0.9752462268950247
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,RFE (matched k),41,0.9918137282896602
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,RFE (own k),3,0.9747958175635413
+SimpleHome_XCS7_1003_WHT_Security_Camera,1,All features,115,0.9848151853602035

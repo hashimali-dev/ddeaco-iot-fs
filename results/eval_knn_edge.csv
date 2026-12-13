@@ -1,0 +1,121 @@
+setting,seed,algo,k,f1
+edge,1,DDE-ACO,6,0.9263806120573658
+edge,1,GA,6,0.9263806120573658
+edge,1,Random search,16,0.9264163225705626
+edge,1,MI (matched k),6,0.8459168721980247
+edge,1,MI (own k),16,0.9282708497144844
+edge,1,DT-importance (matched k),6,0.836864331236536
+edge,1,DT-importance (own k),10,0.9307848831179945
+edge,1,mRMR (matched k),6,0.8475000074927943
+edge,1,mRMR (own k),16,0.9329095087923682
+edge,1,RFE (matched k),6,0.836864331236536
+edge,1,RFE (own k),8,0.9288627430603544
+edge,1,All features,28,0.9301101373532668
+edge,2,DDE-ACO,8,0.9307852722657178
+edge,2,GA,9,0.9298886489734361
+edge,2,Random search,14,0.9306866961914432
+edge,2,MI (matched k),8,0.8474287781632095
+edge,2,MI (own k),12,0.930944536144414
+edge,2,DT-importance (matched k),8,0.9288627430603544
+edge,2,DT-importance (own k),11,0.930944536144414
+edge,2,mRMR (matched k),8,0.8474287781632095
+edge,2,mRMR (own k),27,0.9285096723987798
+edge,2,RFE (matched k),8,0.9288627430603544
+edge,2,RFE (own k),28,0.9281885163328684
+edge,2,All features,28,0.9301101373532668
+edge,3,DDE-ACO,7,0.9301188743106603
+edge,3,GA,7,0.9301188743106603
+edge,3,Random search,13,0.9265663061971618
+edge,3,MI (matched k),7,0.8458456428684399
+edge,3,MI (own k),11,0.9329553429408924
+edge,3,DT-importance (matched k),7,0.8486587858846388
+edge,3,DT-importance (own k),10,0.9307848831179945
+edge,3,mRMR (matched k),7,0.8474287781632095
+edge,3,mRMR (own k),11,0.9329553429408924
+edge,3,RFE (matched k),7,0.8486587858846388
+edge,3,RFE (own k),10,0.9307848831179945
+edge,3,All features,28,0.9301101373532668
+edge,4,DDE-ACO,6,0.9274016277928012
+edge,4,GA,6,0.9264895338141046
+edge,4,Random search,14,0.9308562798596849
+edge,4,MI (matched k),6,0.8458456428684399
+edge,4,MI (own k),11,0.9329553429408924
+edge,4,DT-importance (matched k),6,0.836864331236536
+edge,4,DT-importance (own k),9,0.9330266242715469
+edge,4,mRMR (matched k),6,0.8475000074927943
+edge,4,mRMR (own k),11,0.9329553429408924
+edge,4,RFE (matched k),6,0.836864331236536
+edge,4,RFE (own k),9,0.9330266242715469
+edge,4,All features,28,0.9301101373532668
+edge,5,DDE-ACO,8,0.9289273206187313
+edge,5,GA,8,0.9289273206187313
+edge,5,Random search,13,0.9312525919306673
+edge,5,MI (matched k),8,0.8474287781632095
+edge,5,MI (own k),12,0.930944536144414
+edge,5,DT-importance (matched k),8,0.9288627430603544
+edge,5,DT-importance (own k),13,0.9308552180470292
+edge,5,mRMR (matched k),8,0.8474287781632095
+edge,5,mRMR (own k),27,0.9295924522707282
+edge,5,RFE (matched k),8,0.9288627430603544
+edge,5,RFE (own k),28,0.9293075949483234
+edge,5,All features,28,0.9301101373532668
+edge,6,DDE-ACO,7,0.9265663061971618
+edge,6,GA,7,0.9264425605473132
+edge,6,Random search,12,0.9260613447551125
+edge,6,MI (matched k),7,0.8458456428684399
+edge,6,MI (own k),24,0.9302950309686054
+edge,6,DT-importance (matched k),7,0.8486587858846388
+edge,6,DT-importance (own k),11,0.928951966344389
+edge,6,mRMR (matched k),7,0.8474287781632095
+edge,6,mRMR (own k),27,0.930089230942373
+edge,6,RFE (matched k),7,0.8486587858846388
+edge,6,RFE (own k),28,0.9302244276574594
+edge,6,All features,28,0.9301101373532668
+edge,7,DDE-ACO,8,0.9289273206187313
+edge,7,GA,8,0.929050593733942
+edge,7,Random search,12,0.9245500798028528
+edge,7,MI (matched k),8,0.8474287781632095
+edge,7,MI (own k),15,0.9307650879626099
+edge,7,DT-importance (matched k),8,0.9288627430603544
+edge,7,DT-importance (own k),9,0.9316696363100209
+edge,7,mRMR (matched k),8,0.8474287781632095
+edge,7,mRMR (own k),27,0.9284369651256896
+edge,7,RFE (matched k),8,0.9288627430603544
+edge,7,RFE (own k),8,0.9288627430603544
+edge,7,All features,28,0.9301101373532668
+edge,8,DDE-ACO,8,0.9268004020143489
+edge,8,GA,8,0.9268004020143489
+edge,8,Random search,17,0.9285363849671732
+edge,8,MI (matched k),8,0.8474287781632095
+edge,8,MI (own k),15,0.9307650879626099
+edge,8,DT-importance (matched k),8,0.9288627430603544
+edge,8,DT-importance (own k),10,0.929836602251432
+edge,8,mRMR (matched k),8,0.8474287781632095
+edge,8,mRMR (own k),27,0.9285096723987798
+edge,8,RFE (matched k),8,0.9288627430603544
+edge,8,RFE (own k),8,0.9288627430603544
+edge,8,All features,28,0.9301101373532668
+edge,9,DDE-ACO,7,0.9241657417307964
+edge,9,GA,7,0.9241657417307964
+edge,9,Random search,14,0.9208597876014358
+edge,9,MI (matched k),7,0.8458456428684399
+edge,9,MI (own k),12,0.930944536144414
+edge,9,DT-importance (matched k),7,0.8486587858846388
+edge,9,DT-importance (own k),11,0.928951966344389
+edge,9,mRMR (matched k),7,0.8474287781632095
+edge,9,mRMR (own k),21,0.9307309420685296
+edge,9,RFE (matched k),7,0.8486587858846388
+edge,9,RFE (own k),9,0.9330266242715469
+edge,9,All features,28,0.9301101373532668
+edge,10,DDE-ACO,7,0.930760235411114
+edge,10,GA,7,0.930760235411114
+edge,10,Random search,7,0.9273570808673333
+edge,10,MI (matched k),7,0.8458456428684399
+edge,10,MI (own k),11,0.9329553429408924
+edge,10,DT-importance (matched k),7,0.8486587858846388
+edge,10,DT-importance (own k),8,0.9288627430603544
+edge,10,mRMR (matched k),7,0.8474287781632095
+edge,10,mRMR (own k),12,0.9329553429408924
+edge,10,RFE (matched k),7,0.8486587858846388
+edge,10,RFE (own k),8,0.9288627430603544
+edge,10,All features,28,0.9301101373532668
