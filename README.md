@@ -1,6 +1,6 @@
 # ddeaco-iot-fs
 
-Code for the paper *"When Does Metaheuristic Feature Selection Pay Off for Lightweight IoT Intrusion Detection? A Leakage-Controlled Evaluation with a Hybrid DDE–ACO Wrapper"* (H. Ali, University of Alkafeel).
+Code for the paper *"Metaheuristic Feature Selection for Lightweight IoT Intrusion Detection: A Leakage-Controlled Comparative Evaluation with a Hybrid DDE–ACO Wrapper"* (H. Ali, University of Alkafeel).
 
 The repository contains the wrapper optimisers, the leakage-control and splitting code, the evaluation and statistics scripts, and the per-run result tables behind every table and figure in the paper. **It does not contain the datasets**, whose licences do not allow redistribution; see *Data* below.
 
